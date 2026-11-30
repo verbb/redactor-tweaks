@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.0.5 - 2026-11-30
+
+### Changed
+- General cleanup
+
 ## 2.0.4 - 2020-04-16
 
 ### Fixed
