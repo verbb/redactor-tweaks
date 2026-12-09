@@ -40,5 +40,8 @@
         "handle": "redactor-tweaks",
         "changelogUrl": "https://raw.githubusercontent.com/verbb/redactor-tweaks/craft-5/CHANGELOG.md",
         "class": "verbb\\redactortweaks\\RedactorTweaks"
+    },
+    "config": {
+        "sort-packages": true
     }
 }
