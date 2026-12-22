@@ -1,3 +1,6 @@
+> [!NOTE]
+> Like Craft's [Redactor plugin](https://github.com/craftcms/redactor), Redactor Tweaks won't be available for Craft 6, but it will continue to be supported on Craft 5.
+
 <p align="center"><img src="https://assets.verbb.io/plugins/redactor-tweaks/redactor-tweaks-icon.svg" width="100" height="100" alt="Redactor Tweaks icon"></p>
 <h1 align="center">Redactor Tweaks for Craft CMS</h1>
 
