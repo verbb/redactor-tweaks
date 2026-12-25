@@ -1,6 +1,6 @@
 # Usage
 
-Redactor Tweaks changes the appearance of Redactor fields in the Craft control panel. It applies a Helvetica-based font, reduces the text size to 14px and uses smaller toolbar buttons. It does not change the HTML stored by the field or add styling to your public website.
+Redactor Tweaks changes the appearance of Redactor fields in the Craft control panel. It reduces the text size to 14px, tightens the line height and uses smaller toolbar buttons. It does not change the HTML stored by the field or add styling to your public website.
 
 ## Check a Redactor Field
 
